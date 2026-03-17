@@ -1,0 +1,2 @@
+Automobil;OS123AA;Audi;2018;5
+Motocikl;ZG456BB;Yamaha;2020;Sportski
